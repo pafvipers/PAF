@@ -1,0 +1,30 @@
+body{
+  background-color: lightblue;
+  background-image: url(Paf_Logo.png);
+  background-repeat: no-repeat;
+  background-size: 400px;
+  background-position: center;
+  padding-bottom: 500px;
+  
+}
+a{
+  display: inline-block;
+  text-decoration: none;
+  border: 2px solid rgba(247, 219, 219, 0.747);
+  padding: 5px;
+
+}
+a:link{
+  color: blue;
+}
+a:hover{
+  color: rgb(126, 107, 107);
+  background-color: lightblue;
+  border: 1px solid green;
+  border-radius: 6px;
+
+}
+p{
+  color: white;
+  font-size: x-large;
+}
